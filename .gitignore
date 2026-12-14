@@ -4,6 +4,7 @@
 .project
 
 # Build & compiled outputs
+src/application/
 bin/application/
 target/classes/
 build.fxbuild
