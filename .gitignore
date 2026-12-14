@@ -1,6 +1,9 @@
+# Eclipse IDE files
 .settings/
-bin/
-target/
 .classpath
 .project
+
+# Build & compiled outputs
+bin/application/
+target/classes/
 build.fxbuild
