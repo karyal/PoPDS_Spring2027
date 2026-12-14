@@ -1,7 +1,6 @@
-.settings/
-bin/
-target/
+/.settings/
+/bin/
+/target/
 .classpath
 .project
-build.fx build
-readme.md
+build.fxbuild
